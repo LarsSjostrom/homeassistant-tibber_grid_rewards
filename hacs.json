@@ -1,7 +1,6 @@
 {
-  "name": "Tibber Grid Reward",
+  "name": "Tibber Grid Reward (LarsSjostrom fork)",
   "render_readme": true,
   "homeassistant": "2024.1.6",
-  "zip_release": true,
-  "filename": "tibber_grid_reward.zip"
+  "zip_release": false
 }

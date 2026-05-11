@@ -1,12 +1,12 @@
 {
   "domain": "tibber_grid_reward",
   "name": "Tibber Grid Reward",
-  "codeowners": ["@JohNan"],
+  "codeowners": ["@JohNan", "@LarsSjostrom"],
   "config_flow": true,
-  "documentation": "https://github.com/gemini/tibber-grid-reward",
+  "documentation": "https://github.com/LarsSjostrom/homeassistant-tibber_grid_rewards",
   "integration_type": "service",
-  "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/gemini/tibber-grid-reward/issues",
-  "requirements": [],
-  "version": "1.0.0"
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/LarsSjostrom/homeassistant-tibber_grid_rewards/issues",
+  "requirements": ["PyJWT>=2.8.0", "websockets>=12.0"],
+  "version": "1.0.1"
 }
